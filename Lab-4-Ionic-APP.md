@@ -87,6 +87,10 @@ Below is the homepage image.
 **HTML Code**
 ![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/html.PNG)
 
+**Unit testing using Jasmine and Karma**
+
+We have performed unit testing on some of the features of the application using Jasmine and Karma.
+
 **Input:**
 
 we need to paste the url of any selected image, next the image gets displayed there, this image is now analysed by google vision API by clicking the analyse button.
@@ -100,6 +104,7 @@ Below is the output.
 ![logoandtext](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home3.PNG)
 
 ![textanalysed](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home4.PNG)
+
 **Validation:**
 
 Following are the validations added in the application
