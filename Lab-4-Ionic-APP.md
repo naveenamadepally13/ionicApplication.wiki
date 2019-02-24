@@ -63,18 +63,54 @@ This is the landing page of the app, where we have an option to register if it i
 
 **3. Home:**
 
+Once the user logins it redirects to home page.In this page we have integrated 2 **ML** (Machine learning) and **NLP** (Natural Language Processor) API's 
+
+**1.Goggle Vision API** -- Image analyzing API, in this application we used 2 features of it
+   - Logo detection from image
+   - Extraction of text from image
+**2.Google Cloud Natural Language API** -- Derive insights from unstructured text using Google machine learning.
+
+Below is the homepage image.
+
+![home](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home%201.PNG)
 
 **Type Script Code:**
 
+![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code1.PNG)
+
+![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code2.PNG)
+
+![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code3.PNG)
+
+![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code4.PNG)
+
+**HTML Code**
+![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/html.PNG)
 
 **Input:**
 
+we need to paste the url of any selected image, next the image gets displayed there, this image is now analysed by google vision API by clicking the analyse button.
+
+![home](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home2.PNG)
 
 **Output:**
 
+Below is the output.
 
+![logoandtext](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home3.PNG)
+
+![textanalysed](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home4.PNG)
 **Validation:**
 
+Following are the validations added in the application
+
+![val1](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.00.41%20PM.png)
+
+![val2](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.01.14%20PM.png)
+
+![val3](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.01.34%20PM.png)
+
+![val4](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.01.34%20PM.png)
 
 
 **Conclusion:**
