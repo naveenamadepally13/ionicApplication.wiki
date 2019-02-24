@@ -22,7 +22,7 @@ WebStorm, GitHub, Ionic Lab, Android Studio
 
 ### Framework Used:
 
-Ionic 4
+Ionic 4,Angular 7
 
 ### Introduction:
 
@@ -53,13 +53,13 @@ The application is divide into 3 main pages:
 
 This is the page where user has to create the account. Once user entered all the required details and click on Register button, all his/her details will be saved in local storage and he will be redirected to login page.
 
-![Register](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%207.14.48%20PM.png)
+![Register](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/register.PNG)
 
 **2. Login**
 
 This is the landing page of the app, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password. We are using local storage to save the registered values and validating that during login. Once user enters correct email address and password he will be redirected to home page. 
 
-![Login](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%207.14.37%20PM.png)
+![Login](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/login.PNG)
 
 **3. Home:**
 
