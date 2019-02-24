@@ -89,7 +89,11 @@ Below is the homepage image.
 
 **Unit testing using Jasmine and Karma**
 
-We have performed unit testing on some of the features of the application using Jasmine and Karma.
+We have performed unit testing on some of the features of the application using Jasmine and Karma. Below is the screenshot of test cases:
+
+![test case](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.27.42%20PM.png)
+
+![test case](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.27.55%20PM.png)
 
 **Input:**
 
