@@ -125,8 +125,6 @@ Following are the validations added in the application
 
 ![val3](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.01.34%20PM.png)
 
-![val4](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.01.34%20PM.png)
-
 
 **Conclusion:**
 
