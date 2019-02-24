@@ -87,6 +87,12 @@ Below is the homepage image.
 **HTML Code**
 ![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/html.PNG)
 
+![htmlcode](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.33.11%20PM.png)
+
+![htmlcode](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.33.21%20PM.png)
+
+![htmlcode](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.33.28%20PM.png)
+
 **Unit testing using Jasmine and Karma**
 
 We have performed unit testing on some of the features of the application using Jasmine and Karma. Below is the screenshot of test cases:
